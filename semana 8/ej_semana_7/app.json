@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Consulta de nombres",
+    "slug": "consulta-de-nombres",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}

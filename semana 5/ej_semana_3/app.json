@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Granada",
+    "slug": "ej-semana-3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true },
+    "android": { "edgeToEdgeEnabled": true },
+    "plugins": ["expo-font"]
+  }
+}
